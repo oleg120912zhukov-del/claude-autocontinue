@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Claude AutoContinue</string>
+    <string name="accessibility_description">Detects Claude usage-limit messages and resumes a conversation when Claude becomes available. It only acts after you enable this service.</string>
+</resources>
